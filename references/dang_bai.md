@@ -21,6 +21,8 @@ Cùng một video đăng nhiều nơi thì mỗi nơi phải có:
 Lưu tất cả vào `ra/dang/CH_BV.txt`, chia mục theo từng nơi đăng.
 
 ## 2. Facebook Reels
+- **TRƯỚC KHI TẢI VIDEO: bấm avatar góc phải xem đang đứng tên ai.** Chrome nhớ lần chuyển Page trước, nên rất dễ đăng nhầm. Muốn về trang cá nhân thì chọn tên cá nhân trong menu đó. Dấu hiệu nhanh: ô "<Tên> ơi, bạn đang nghĩ gì thế?" chỉ có ở trang cá nhân.
+- Hai giao diện khác nhau: Page hiện hộp thoại "Tạo thước phim" (bìa: nút "Chỉnh sửa" trên hình thu nhỏ). Trang cá nhân hiện trang tạo toàn màn hình: ô mô tả ở bước Chỉnh sửa, bìa ở nút "Chọn ảnh bìa" → file-input trong hộp "Chọn hình thu nhỏ", nhãn AI ở bước Cài đặt.
 - **Trang cá nhân**: vào facebook.com/reels/create/.
 - **Page**: mở trang của Page, bấm "Chuyển ngay" ở dải "Chuyển sang Trang của … để bắt đầu quản lý" (đóng khung Messenger nếu nó che nút), rồi vào facebook.com/reels/create/.
 - Bước Tải video: `find` ô file-input ẩn, `file_upload` file `ra/dang/<ten>_10mb.mp4` (bắt buộc < 10 MB, đường dẫn phải nằm trong thư mục dự án; file trong `~/.claude/skills` thì chép ra trước). Bấm Tiếp.
