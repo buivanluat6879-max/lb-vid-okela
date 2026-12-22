@@ -12,8 +12,9 @@
    `python3 scripts/okela_cau_hinh.py dat noi_dang '[{"nen_tang":"facebook","loai":"page","ten":"Tên Page"}, …]'`
    Từ lần sau tự đăng, không hỏi nữa (nếu `tu_dong_dang` là true).
 
-## 1. Mỗi nơi đăng một phiên bản KHÁC nhau
-Cùng một video đăng nhiều nơi thì mỗi nơi phải có:
+## 1. Mặc định: mỗi video chỉ 1 kênh
+`mot_video_mot_kenh: true` → video 1 đăng nơi đăng thứ 1, video 2 đăng nơi thứ 2… (nội dung các video khác nhau). Không đăng lại cùng video lên kênh khác.
+Nếu `false` (1 video đăng nhiều nơi) thì mỗi nơi phải có:
 - **Caption viết lại**: câu mở khác (góc khác: người mua ở thực / nhà đầu tư / người đi làm), thứ tự ý khác.
 - **Bộ hashtag khác**: 12–15 thẻ, trùng tối đa 3 thẻ với nơi khác (60% thẻ ngách, 25% thẻ chủ đề rộng, cuối cùng là 2 thẻ xu hướng).
 - **Ảnh bìa khác**: `python3 scripts/tao_bia.py ra/<ten>.mp4 ra/dang/bia_<noi>.jpg --t <giây> --tren "…|…" --duoi "…|…"`, mỗi nơi một khung hình và một tiêu đề.

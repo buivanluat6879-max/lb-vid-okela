@@ -1,6 +1,6 @@
 ---
 name: lb-vid-okela
-description: LB.VID.OKELA — gõ "OKELA" là tự làm TRỌN GÓI một video dọc 9:16 về HẠ TẦNG (metro, cầu, đường vành đai, cao tốc, quy hoạch, khởi công/thông xe) ở Hà Nội (70%), TP.HCM, Hải Phòng — tự soát máy và cài thiếu, tự săn tin hot đã kiểm chứng, viết kịch bản MỞ (hook gây tò mò) – THÂN (giữ chân bằng số liệu + vòng mở) – KẾT (kêu gọi theo mục tiêu xoay vòng: tăng follow / tăng tương tác / hút data), lồng tiếng tiếng Việt, ghép ảnh thật CC, phụ đề, key text, nhạc, ảnh bìa, rồi tự đăng lên Facebook (trang cá nhân/Page), YouTube Shorts, TikTok qua Claude in Chrome — mỗi nơi caption, hashtag, ảnh bìa khác nhau — và báo link + 3 gợi ý việc tiếp theo. Dùng khi người dùng gõ "OKELA", "okela", "OKELA làm video", "OKELA Hà Nội/HCM/Hải Phòng", "OKELA 3 video", "OKELA ĐĂNG", hoặc gọi mã "LB.VID.OKELA", kể cả khi chỉ gõ đúng một chữ OKELA.
+description: LB.VID.OKELA — gõ "OKELA" là tự làm TRỌN GÓI một video dọc 9:16 về HẠ TẦNG (metro, cầu, đường vành đai, cao tốc, quy hoạch, khởi công/thông xe) ở Hà Nội (70%), TP.HCM, Hải Phòng — tự soát máy và cài thiếu, tự săn tin hot đã kiểm chứng, viết kịch bản MỞ (hook gây tò mò) – THÂN (giữ chân bằng số liệu + vòng mở) – KẾT (kêu gọi theo mục tiêu xoay vòng: tăng follow / tăng tương tác / hút data), lồng tiếng tiếng Việt, ghép ảnh thật CC, phụ đề, key text, nhạc, ảnh bìa, rồi tự đăng lên Facebook (trang cá nhân/Page), YouTube Shorts, TikTok qua Claude in Chrome — mặc định mỗi kênh một video riêng, nội dung khác nhau — và báo link + 3 gợi ý việc tiếp theo. Dùng khi người dùng gõ "OKELA", "okela", "OKELA làm video", "OKELA Hà Nội/HCM/Hải Phòng", "OKELA 3 video", "OKELA ĐĂNG", lịch tự chạy OKELA, hoặc gọi mã "LB.VID.OKELA", kể cả khi chỉ gõ đúng một chữ OKELA.
 ---
 
 # LB.VID.OKELA: gõ OKELA, ra video hạ tầng đã đăng
@@ -10,6 +10,7 @@ K=~/.claude/skills/lb-vid-okela/scripts
 SK3=~/.claude/skills/lb-vid03-edit-video/scripts
 ```
 Người dùng gõ **OKELA** là chạy hết 7 bước dưới đây, không hỏi lại. Chỉ dừng khi: thiếu thứ phải cài mà Claude không tự cài được, cần đăng nhập mạng xã hội, hoặc lần đầu chưa biết đăng ở đâu.
+**Mặc định mỗi video chỉ đăng 1 kênh** (`mot_video_mot_kenh: true` trong `~/.lbvid03/okela.json`): một lần OKELA làm **số video = số nơi đăng**, mỗi video một chủ đề khác (không trùng nhau, không trùng 30 ngày), rồi đăng mỗi video lên đúng một kênh. Lặp bước 2–7 cho từng video.
 Biến thể: `OKELA Hà Nội` (ép thành phố) · `OKELA data` (ép mục tiêu) · `OKELA 3` (làm 3 video liên tiếp, mỗi video một chủ đề) · `OKELA ĐĂNG` (chỉ đăng video đã dựng).
 
 ## 1. Soát máy (≈10 giây)
@@ -44,7 +45,7 @@ Kiểm tra còn ❌ thì sửa rồi dựng lại. Lỗi "ít thay đổi thị 
 ## 6. Đăng: làm theo `references/dang_bai.md`
 - Soát kết nối Claude in Chrome. Thiếu thì hướng dẫn cài và kết nối. Chưa đăng nhập thì nhờ người dùng đăng nhập; tuyệt đối không tự gõ mật khẩu.
 - `noi_dang` rỗng thì hỏi 1 lần đăng ở đâu và lưu lại. Từ lần sau tự đăng, không hỏi.
-- **Mỗi nơi đăng: caption viết lại, bộ hashtag khác, ảnh bìa khác (`tao_bia.py`), bình luận đầu khác.** Mẫu ở `references/ch_bv_mau.md`. Ghi tất cả vào `ra/dang/CH_BV.txt`.
+- Mỗi video gắn với một nơi đăng; viết caption, hashtag, ảnh bìa (`tao_bia.py`), bình luận đầu riêng cho nơi đó. Chỉ khi `mot_video_mot_kenh: false` mới đăng 1 video nhiều nơi, và khi đó **mỗi nơi phải đổi caption, hashtag, ảnh bìa, bình luận đầu.** Mẫu ở `references/ch_bv_mau.md`. Ghi tất cả vào `ra/dang/CH_BV.txt`.
 - Bật nhãn nội dung AI (giọng đọc là AI).
 
 ## 7. Ghi sổ và báo cáo

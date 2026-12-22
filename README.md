@@ -64,3 +64,9 @@ references/dang_bai.md            đăng Facebook/YouTube/TikTok qua Claude in C
 Chỉ dùng ảnh và nhạc có giấy phép mở (có ghi credit) hoặc của chính bạn. Số liệu quy hoạch luôn ghi rõ "đề xuất", "dự kiến" nếu chưa phê duyệt. Video có giọng AI được gắn nhãn nội dung AI khi đăng. Skill không hứa lợi nhuận đầu tư.
 
 Giấy phép: MIT.
+
+## Tự chạy theo lịch (ví dụ 11:00 và 20:00 mỗi ngày)
+Trong Claude desktop (tab Code) nói: *"Đặt lịch chạy OKELA lúc 11h trưa và 20h tối mỗi ngày"*. Claude sẽ tạo một tác vụ định kỳ (cron `0 11,20 * * *`) gọi skill này. Mỗi lần chạy làm số video = số nơi đăng trong `~/.lbvid03/okela.json` (mỗi video một chủ đề, đăng đúng một kênh).
+- Máy phải bật, app Claude đang mở, Chrome đã đăng nhập mạng xã hội và kết nối Claude in Chrome.
+- Lần đầu nên bấm **Run now** trong trang tác vụ để duyệt trước các quyền (Chrome, chạy lệnh), các lần sau không bị dừng giữa chừng.
+- Muốn 1 video đăng nhiều kênh: `python3 scripts/okela_cau_hinh.py dat mot_video_mot_kenh false`.

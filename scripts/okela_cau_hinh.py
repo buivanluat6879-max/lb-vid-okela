@@ -21,6 +21,7 @@ MAC_DINH = {
     "toc_do": "1.08",
     "do_dai_giay": [45, 75],     # độ dài mục tiêu của video
     "noi_dang": [],              # [] = hỏi 1 lần ở lần chạy đầu rồi lưu. Mục: {"nen_tang":"facebook|youtube|tiktok","loai":"canhan|page","ten":"..."}
+    "mot_video_mot_kenh": True,  # True = mỗi video chỉ đăng 1 nơi; OKELA làm số video = số nơi đăng, mỗi video 1 chủ đề khác. False = 1 video đăng mọi nơi (mỗi nơi đổi caption/hashtag/bìa)
     "tu_dong_dang": True,        # True = dựng xong tự đăng, không hỏi lại
     "lien_he": "",               # dùng cho mục tiêu data: "Tên · số điện thoại" (trống = chỉ kêu gọi inbox)
     "anh_nguoi_dan": "",         # PNG tách nền của người dẫn (tuỳ chọn) — đặt lên ảnh bìa

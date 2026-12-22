@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 1.1.0 (2026-12-22)
+- Mặc định mỗi video chỉ đăng 1 kênh: OKELA làm số video = số nơi đăng, mỗi video 1 chủ đề (`mot_video_mot_kenh`).
+- Hướng dẫn lịch tự chạy (11:00 và 20:00) trong README.
+
 ## 1.0.1 (2026-12-22)
 - dang_bai.md: soát tài khoản đang đứng trước khi đăng; ghi rõ 2 giao diện Reels (Page / trang cá nhân).
 
