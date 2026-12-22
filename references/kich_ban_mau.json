@@ -1,0 +1,32 @@
+{
+ "ten": "metro-ha-noi-28-ga-uu-tien",
+ "giong": "bac-nam",
+ "toc_do": "1.08",
+ "phan": [
+  {"cau": [
+    {"doc": "Hai mươi tám nhà ga Mê trô vừa được Hà Nội chọn làm trước.", "chu": "28 nhà ga Metro vừa được Hà Nội chọn làm trước."},
+    {"doc": "Nhà bạn có nằm gần ga nào không? Xem đến cuối để biết ga nào làm đầu tiên.", "chu": "Nhà bạn có nằm gần ga nào không? Xem đến cuối để biết ga nào làm đầu tiên."}],
+   "hinh": [{"anh": "broll/metro/03_commons.jpg", "chuyen_dong": "vao"}]},
+  {"cau": [
+    {"doc": "Theo hồ sơ quy hoạch đang lấy ý kiến, mười tám ga làm ở đợt một, mười ga bổ sung ở đợt hai.", "chu": "Theo hồ sơ quy hoạch đang lấy ý kiến, 18 ga làm ở đợt 1, 10 ga bổ sung ở đợt 2."}],
+   "hinh": [{"anh": "broll/metro/01_commons.jpg", "chuyen_dong": "trai"}]},
+  {"cau": [
+    {"doc": "Nhưng điều đáng chú ý nhất lại nằm ở tuyến số tám: mười hai ga, nhiều nhất thành phố.", "chu": "Nhưng điều đáng chú ý nhất lại nằm ở tuyến số 8: 12 ga, nhiều nhất thành phố."}],
+   "hinh": [{"anh": "broll/metro/05_commons.jpg", "chuyen_dong": "phai"}, {"anh": "broll/thanhpho/02_openverse.jpg", "chuyen_dong": "ra"}]},
+  {"cau": [
+    {"doc": "Theo dõi kênh để xem phần hai, mình soi kỹ từng ga gần nhà bạn.", "chu": "Theo dõi kênh để xem phần 2, mình soi kỹ từng ga gần nhà bạn."}],
+   "hinh": [{"anh": "broll/thanhpho/04_commons.jpg", "chuyen_dong": "vao"}]}
+ ],
+ "ke_hoach": {
+  "hook": {"kicker": "METRO HÀ NỘI", "dong1": "28 GA LÀM TRƯỚC", "dong2": "CÓ GẦN NHÀ BẠN?", "dur": 3.0, "y": 0.17},
+  "phu_de": {"bat": true, "so_chu": 4, "tu_khoa": ["28 nhà ga", "Metro", "đợt 1", "18 ga", "tuyến số 8", "12 ga"]},
+  "chu_dong": [
+   {"khi_noi": "18 ga làm ở", "kieu": "dem_so", "chu": "18 GA", "phu": "làm trước · đợt 1", "dur": 1.8},
+   {"khi_noi": "tuyến số 8:", "kieu": "dap", "chu": "TUYẾN 8 · 12 GA", "phu": "nhiều nhất", "dur": 1.8, "co": 110},
+   {"khi_noi": "xem phần 2,", "kieu": "xep_chu", "chu": "PHẦN 2: GA GẦN NHÀ BẠN", "dur": 2.2, "co": 100}
+  ],
+  "cta": {"text": "THEO DÕI ĐỂ XEM PHẦN 2", "dur": 4.0},
+  "logo": false,
+  "bia": {"t_goc": 1.0}
+ }
+}
